@@ -19,4 +19,4 @@ python -m pytest
 
 ## Notes
 
-The functions recieve a number and return the converted value as a float.
+The functions receive a number and return the converted value as a float.
